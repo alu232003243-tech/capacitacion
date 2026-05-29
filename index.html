@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control del Foco</title>
+    <!-- CORREGIDO: Ruta relativa para los estilos CSS -->
+    <link rel="stylesheet" href="Foco_estilo.css">
+</head>
+<body>
+
+    <h1>Interruptor de Foco</h1>
+
+    <div class="contenedor-foco">
+    <!-- Ahora apunta al nombre simplificado -->
+    <img id="foco" src="apagado.jpg" alt="Foco">
+    </div>
+
+    <button class="btn-encendido" onclick="encenderFoco()">Encendido</button>
+    <button class="btn-apagado" onclick="apagarFoco()">Apagado</button>
+
+    <!-- CORREGIDO: Ruta relativa para el archivo de JavaScript -->
+    <script src="Foco_java.js"></script>
+</body>
+</html>
